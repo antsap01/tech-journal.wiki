@@ -9,3 +9,8 @@ ls- this command allows Linux users to list what is inside a directory of their 
 rm- this command allows you to remove both files and directories. 
 
 shutdown- this command allows you to power off your Linux box
+
+
+Securing SSH assignment:
+
+file:///C:/Users/Anthony/Downloads/tech%20journal%20securing%20SSH%20sys-255.pdf
