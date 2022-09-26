@@ -14,3 +14,6 @@ shutdown- this command allows you to power off your Linux box
 Securing SSH assignment:
 
 file:///C:/Users/Anthony/Downloads/tech%20journal%20securing%20SSH%20sys-255.pdf
+
+LAB04 tech journal: 
+https://docs.google.com/document/d/1PojlBRtP2lr1v7RmtGok4-EmDacw0AKTj8e32EO56Lg/edit 
